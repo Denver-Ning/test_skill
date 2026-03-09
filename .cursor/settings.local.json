@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x:*)",
+      "Bash(/Users/zhangshuaining/code/my-project/.agents/skills/README.md:*)",
+      "Bash(python3:*)",
+      "Bash(unzip:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
